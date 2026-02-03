@@ -1,1 +1,1 @@
-This is Registration App
+This is Registration App using servlet,Jdbc
