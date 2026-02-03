@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 //Utility Class - always static methods or variables or both present
 public class DbConnect  {
-	//dbconn
+	
 	static {
 		//manually mysql driver load panrom
 		try {
