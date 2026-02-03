@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: #f0f4ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    width: 360px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #2b2d42;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #4361ee;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3a0ca3;
+}
+
+/* Anchor link styling - same theme */
+.register-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register-text a {
+    color: #4361ee;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+    <h2>Login</h2>
+
+    <form action="validate" method="post">
+
+        <label for="uname">Username</label>
+        <input type="text" name="uname" id="uname" placeholder="Enter username" required>
+
+        <label for="pass">Password</label>
+        <input type="password" name="pass" id="pass" placeholder="Enter password" required>
+
+        <button type="submit">Login</button>
+
+        <p class="register-text">
+            If not registered, 
+            <a href="registration.html">please register</a>
+        </p>
+
+    </form>
+</div>
+
+</body>
+</html>

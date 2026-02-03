@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Registration</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: #f0f4ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background: white;
+    padding: 22px;      /* reduced */
+    width: 280px;       /* reduced */
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #2b2d42;
+    margin-bottom: 10px;
+    font-size: 18px;    /* smaller */
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 3px;
+    font-size: 13px;    /* smaller */
+}
+
+input {
+    width: 100%;
+    padding: 6px;       /* reduced */
+    margin-bottom: 8px; /* reduced */
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;       /* reduced */
+    background: #4361ee;
+    color: white;
+    border: none;
+    border-radius: 18px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #3a0ca3;
+}
+
+.login-link {
+    display: block;
+    text-align: center;
+    margin-top: 8px;
+    font-size: 12px;    /* smaller */
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+<h2>Register</h2>
+
+<form action="register" method="post">
+
+<label>Name</label>
+<input type="text" name="name" placeholder="Enter name" required>
+
+<label>Email</label>
+<input type="email" name="email" placeholder="Enter email" required>
+
+<label>Mobile</label>
+<input type="tel" name="mobile" placeholder="Enter mobile" required>
+
+<label>Username</label>
+<input type="text" name="username" placeholder="Choose username" required>
+
+<label>Password</label>
+<input type="password" name="password" placeholder="Choose password" required>
+
+<button type="submit">Register</button>
+
+<a href="login-cred.html" class="login-link">
+Already have an account? Login
+</a>
+
+</form>
+</div>
+
+</body>
+</html>
